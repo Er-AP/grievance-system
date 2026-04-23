@@ -2,7 +2,7 @@ import { useState, useEffect, useRef } from "react";
 import axios from "axios";
 import "./App.css";
 
-const url = "http://localhost:5000/api";
+const url = `${import.meta.env.VITE_API_URL}/api`;
 
 const CATEGORIES = ["Academic", "Hostel", "Library", "Transport", "Administration", "Fee", "Other"];
 const STATUS_COLORS = {
